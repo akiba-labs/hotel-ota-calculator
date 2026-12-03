@@ -79,7 +79,7 @@ const faq: FaqItem[] = [
     q: "Is there an API for AI agents?",
     a: isGithubPages
       ? API_PAUSED_NOTE
-      : "Yes. GET https://hotel-ota-calculator.vercel.app/api/calculate?rooms=20&adr=150&occupancy=70&otaShare=60&commission=18 returns the same numbers as JSON with no key. It is also a tool on the free Free Agent Tools MCP server at https://free-agent-tools.vercel.app/mcp.",
+      : "Yes. GET https://hotel-ota-calculator.vercel.app/api/calculate?rooms=20&adr=150&occupancy=70&otaShare=60&commission=18 returns the same numbers as JSON with no key. Agent API: coming back soon.",
   },
 ];
 
