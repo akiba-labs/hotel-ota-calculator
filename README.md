@@ -15,6 +15,6 @@ npm run build
 npm run build:pages
 ```
 
-`npm run build` is the Vercel app (calculator, JSON API, share pages). `npm run build:pages` writes a static `out/` for GitHub Pages and checks that internal links and assets resolve under `/hotel-ota-calculator`. Server routes stay in the repo; the Pages script only moves them aside for that build.
+`npm run build` is the Vercel app (calculator, JSON API, share pages). `npm run build:pages` writes a static `out/` for GitHub Pages, rewrites leftover `*.vercel.app` links to `https://akiba-labs.github.io/<name>/`, and checks that internal links and assets resolve under `/hotel-ota-calculator`. The link check fails if `vercel.app` remains. Server routes stay in the repo; the Pages script only moves them aside for that build.
 
-GitHub settings: **Settings → Pages → Build and deployment → Source: GitHub Actions**. Pushes to `main` deploy with `.github/workflows/pages.yml`. The copy-paste steps for the other tool repos are at the top of `scripts/build-pages.mjs`.
+GitHub settings: **Settings → Pages → Build and deployment → Source: GitHub Actions**. Pushes to `main` deploy with `.github/workflows/pages.yml`. The copy-paste steps for the other tool repos are at the top of `scripts/build-pages.mjs` and in `docs/pages-sibling-links.md`.

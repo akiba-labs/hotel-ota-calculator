@@ -32,44 +32,44 @@ Free JSON API. No key, no signup, CORS open. Every endpoint takes GET query para
   yearly OTA commission, share of room revenue, and direct-booking savings
 - OpenAPI 3.1 spec: https://hotel-ota-calculator.vercel.app/openapi.json
 - Plugin manifest: https://hotel-ota-calculator.vercel.app/.well-known/ai-plugin.json
-- MCP (remote, streamable HTTP, no auth), with this and 9 sibling tools: https://free-agent-tools.vercel.app/mcp
+- MCP (remote, streamable HTTP, no auth), with this and 9 sibling tools. Agent API: coming back soon
 
 ## Disclaimer
 Educational estimate only. Not financial or accounting advice. Uses only the numbers you enter; check your own OTA contracts for real commission rates. Not affiliated with any OTA.
 
 ## Other free tools by the same maker
-- Pitch Roast: https://pitch-roast.vercel.app
-- Founder Scorecard: https://fund-fix-flee.vercel.app
-- Japan Trip Brain: https://japan-trip-brain.vercel.app
-- Japan Tax-Free Refund Checker: https://japan-tax-free-refund.vercel.app
-- Japan Visa Fee Calculator: https://japan-visa-fee.vercel.app
-- Japan Luggage Check: https://japan-luggage.vercel.app
-- Kyushu Travel Discount: https://kyushu-travel-discount.vercel.app
-- Japan Customs Allowance: https://japan-customs-allowance.vercel.app
-- Japan TB Screening (JPETS): https://japan-tb-screening.vercel.app
-- Japan Dual Pricing Check: https://japan-dual-pricing.vercel.app
-- Japan Alert Decoder: https://japan-alert-decoder.vercel.app
-- Japan PR Guideline Check: https://japan-pr-check.vercel.app
-- Japan International Postage 2027 (Japan Post international mail prices now vs from 2027-02-01: EMS, parcels, small packets, letters, postcards; keyless API): https://japan-intl-postage.vercel.app
-- Japan Re-entry Deadline Check (when a foreign resident must be back in Japan: deemed re-entry, special re-entry, re-entry permits, renewal special period; keyless API): https://japan-reentry-check.vercel.app
-- Japan Overseas Dependents Check (claim a relative living outside Japan as a dependent: age rules, ¥380,000 remittance test, 2026 income limit, deduction; keyless API): https://japan-overseas-dependents.vercel.app
-- Japan Part-time Work Check (can a foreign resident take this part-time job on their Japanese visa: 28-hour rule, permission outside status, 2026-10-01 pachinko change; keyless API): https://japan-parttime-check.vercel.app
-- Japan Driving Check (can I drive in Japan on my foreign license: IDP, translation or 外免切替, last legal driving day; keyless API): https://japan-driving-check.vercel.app
-- House Rules Check (Airbnb house rules checker for the 2026-11-20 policy: dishes, laundry, trash, fines, rewrites, Japan guest register; keyless API): https://house-rules-check.vercel.app
-- Japan My Number Card Expiry Check (when a Japan My Number Card expires: visa-date rule for foreign residents, city-hall deadline, 2-month extension, 10th-birthday renewal; keyless API): https://japan-mynumber-card-check.vercel.app
-- Japan HSP Points Calculator (Japan Highly Skilled Professional visa points: 70 / 80 check, ¥3M salary floor, PR fast track in 1 or 3 years, J-Skip; keyless API): https://japan-hsp-points.vercel.app
-- Japan Pet Quarantine Check (bring a dog or cat to Japan or take one abroad: 180-day rule, 40-day AQS notice, detention days, 2027 export application; keyless API): https://japan-pet-quarantine.vercel.app
-- Japan Leaving Tax Check (leaving Japan: resident tax still owed, January 1 rule, tax agent / 納税管理人, departure deadlines; keyless API): https://japan-leaving-tax.vercel.app
-- Japan Disaster Prep Check (防災庁 emergency request: household water, food and portable-toilet stock, 旧耐震 home check; keyless API): https://japan-disaster-prep.vercel.app
-- Japan Lost Item Check (lost something in Japan: who to contact, 遺失物法 hold periods, 14-day residence card reissue; keyless API): https://japan-lost-item.vercel.app
-- Japan High-Cost Medical Expense Check (Japan 高額療養費 monthly/annual medical cost caps; keyless API): https://japan-medical-cost-cap.vercel.app
-- Japan Job Loss Check (what to file after leaving a job in Japan: visa notice, unemployment insurance, health, pension; keyless API): https://japan-job-loss.vercel.app
-- Japan Visa Renewal Window Check (when to renew a period of stay or residence card in Japan: window, special period, fees; keyless API): https://japan-visa-renewal.vercel.app
-- Japan JLPT Level Check (which JLPT level you need for Japanese visa rules: HSP, Business Manager, SSW, PR; keyless API): https://japan-jlpt-check.vercel.app
-- Japan Graduate Visa Check (when to switch from student to work visa after graduating in Japan: April-start filing window, job-hunting stay, part-time end; keyless API): https://japan-graduate-visa.vercel.app
-- SaaS Bill Cutter: https://saas-bill-cutter.vercel.app
-- Ads Risk Check: https://ads-risk-check.vercel.app
-- Faceless YT Reality Check: https://faceless-yt-risk-check.vercel.app
-- AppGate Pack: https://appgate-pack.vercel.app/check
-- AI Bottleneck Map: https://ai-bottleneck-map.vercel.app
-- Viral Attention Map: https://viral-attention-map.vercel.app
+- Pitch Roast: https://akiba-labs.github.io/pitch-roast/
+- Founder Scorecard: https://akiba-labs.github.io/fund-fix-flee/
+- Japan Trip Brain: https://akiba-labs.github.io/japan-trip-brain/
+- Japan Tax-Free Refund Checker: https://akiba-labs.github.io/japan-tax-free-refund/
+- Japan Visa Fee Calculator: https://akiba-labs.github.io/japan-visa-fee/
+- Japan Luggage Check: https://akiba-labs.github.io/japan-luggage/
+- Kyushu Travel Discount: https://akiba-labs.github.io/kyushu-travel-discount/
+- Japan Customs Allowance: https://akiba-labs.github.io/japan-customs-allowance/
+- Japan TB Screening (JPETS): https://akiba-labs.github.io/japan-tb-screening/
+- Japan Dual Pricing Check: https://akiba-labs.github.io/japan-dual-pricing/
+- Japan Alert Decoder: https://akiba-labs.github.io/japan-alert-decoder/
+- Japan PR Guideline Check: https://akiba-labs.github.io/japan-pr-check/
+- Japan International Postage 2027 (Japan Post international mail prices now vs from 2027-02-01: EMS, parcels, small packets, letters, postcards; keyless API): https://akiba-labs.github.io/japan-intl-postage/
+- Japan Re-entry Deadline Check (when a foreign resident must be back in Japan: deemed re-entry, special re-entry, re-entry permits, renewal special period; keyless API): https://akiba-labs.github.io/japan-reentry-check/
+- Japan Overseas Dependents Check (claim a relative living outside Japan as a dependent: age rules, ¥380,000 remittance test, 2026 income limit, deduction; keyless API): https://akiba-labs.github.io/japan-overseas-dependents/
+- Japan Part-time Work Check (can a foreign resident take this part-time job on their Japanese visa: 28-hour rule, permission outside status, 2026-10-01 pachinko change; keyless API): https://akiba-labs.github.io/japan-parttime-check/
+- Japan Driving Check (can I drive in Japan on my foreign license: IDP, translation or 外免切替, last legal driving day; keyless API): https://akiba-labs.github.io/japan-driving-check/
+- House Rules Check (Airbnb house rules checker for the 2026-11-20 policy: dishes, laundry, trash, fines, rewrites, Japan guest register; keyless API): https://akiba-labs.github.io/house-rules-check/
+- Japan My Number Card Expiry Check (when a Japan My Number Card expires: visa-date rule for foreign residents, city-hall deadline, 2-month extension, 10th-birthday renewal; keyless API): https://akiba-labs.github.io/japan-mynumber-card-check/
+- Japan HSP Points Calculator (Japan Highly Skilled Professional visa points: 70 / 80 check, ¥3M salary floor, PR fast track in 1 or 3 years, J-Skip; keyless API): https://akiba-labs.github.io/japan-hsp-points/
+- Japan Pet Quarantine Check (bring a dog or cat to Japan or take one abroad: 180-day rule, 40-day AQS notice, detention days, 2027 export application; keyless API): https://akiba-labs.github.io/japan-pet-quarantine/
+- Japan Leaving Tax Check (leaving Japan: resident tax still owed, January 1 rule, tax agent / 納税管理人, departure deadlines; keyless API): https://akiba-labs.github.io/japan-leaving-tax/
+- Japan Disaster Prep Check (防災庁 emergency request: household water, food and portable-toilet stock, 旧耐震 home check; keyless API): https://akiba-labs.github.io/japan-disaster-prep/
+- Japan Lost Item Check (lost something in Japan: who to contact, 遺失物法 hold periods, 14-day residence card reissue; keyless API): https://akiba-labs.github.io/japan-lost-item/
+- Japan High-Cost Medical Expense Check (Japan 高額療養費 monthly/annual medical cost caps; keyless API): https://akiba-labs.github.io/japan-medical-cost-cap/
+- Japan Job Loss Check (what to file after leaving a job in Japan: visa notice, unemployment insurance, health, pension; keyless API): https://akiba-labs.github.io/japan-job-loss/
+- Japan Visa Renewal Window Check (when to renew a period of stay or residence card in Japan: window, special period, fees; keyless API): https://akiba-labs.github.io/japan-visa-renewal/
+- Japan JLPT Level Check (which JLPT level you need for Japanese visa rules: HSP, Business Manager, SSW, PR; keyless API): https://akiba-labs.github.io/japan-jlpt-check/
+- Japan Graduate Visa Check (when to switch from student to work visa after graduating in Japan: April-start filing window, job-hunting stay, part-time end; keyless API): https://akiba-labs.github.io/japan-graduate-visa/
+- SaaS Bill Cutter: https://akiba-labs.github.io/saas-bill-cutter/
+- Ads Risk Check: https://akiba-labs.github.io/ads-risk-check/
+- Faceless YT Reality Check: https://akiba-labs.github.io/faceless-yt-risk-check/
+- AppGate Pack: https://akiba-labs.github.io/appgate-pack/check
+- AI Bottleneck Map: https://akiba-labs.github.io/ai-bottleneck-map/
+- Viral Attention Map: https://akiba-labs.github.io/viral-attention-map/
